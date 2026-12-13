@@ -1,0 +1,70 @@
+{
+  "source": "fallback",
+  "fetchedAt": "2026-12-13",
+  "version": "2.1.2",
+  "releaseUrl": "https://github.com/rafliadipratama/sorafy/releases/tag/v2.1.2",
+  "checksumsUrl": "https://github.com/rafliadipratama/sorafy/releases/download/v2.1.2/sha256sums.txt",
+  "assets": {
+    "win-setup": {
+      "filename": "SoraFy.Setup.2.1.2.exe",
+      "downloadUrl": "https://github.com/rafliadipratama/sorafy/releases/download/v2.1.2/SoraFy.Setup.2.1.2.exe",
+      "sizeBytes": 137160831,
+      "size": "131 MB",
+      "sha256": "1263da63a683111290963ae46aef7a16b3ce6588f7e49404e3ab16308e791e61"
+    },
+    "linux-appimage": {
+      "filename": "SoraFy-2.1.2.AppImage",
+      "downloadUrl": "https://github.com/rafliadipratama/sorafy/releases/download/v2.1.2/SoraFy-2.1.2.AppImage",
+      "sizeBytes": 168506029,
+      "size": "161 MB",
+      "sha256": "0997560b407f593b508c24c8d8d1f8d5097e7cfccd62d6b98be9245cc6f573af"
+    },
+    "linux-deb": {
+      "filename": "sorafy_2.1.2_amd64.deb",
+      "downloadUrl": "https://github.com/rafliadipratama/sorafy/releases/download/v2.1.2/sorafy_2.1.2_amd64.deb",
+      "sizeBytes": 142792472,
+      "size": "136 MB",
+      "sha256": "3b236fb3ec94f2dfe4b7b5bcb5a3330f7cd06366606fde279a6abc72834bdc3e"
+    },
+    "linux-rpm": {
+      "filename": "sorafy-2.1.2.x86_64.rpm",
+      "downloadUrl": "https://github.com/rafliadipratama/sorafy/releases/download/v2.1.2/sorafy-2.1.2.x86_64.rpm",
+      "sizeBytes": 131230982,
+      "size": "125 MB",
+      "sha256": "4509006ac78fd65ee656380084b2ec095313f942599fd8110bb1cda7056350a6"
+    },
+    "mac-arm": {
+      "filename": "SoraFy-2.1.2-arm64.dmg",
+      "downloadUrl": "https://github.com/rafliadipratama/sorafy/releases/download/v2.1.2/SoraFy-2.1.2-arm64.dmg",
+      "sizeBytes": 169101668,
+      "size": "161 MB",
+      "sha256": "98fce54a84c0ee5012ddb6b33bfe918d6687e37cd26c151bab6159ce890e86e4"
+    },
+    "android-apk": {
+      "filename": "app-release.apk",
+      "downloadUrl": "https://github.com/rafliadipratama/sorafy/releases/download/v2.1.2/app-release.apk",
+      "sizeBytes": 4729716,
+      "size": "4.5 MB",
+      "sha256": "dbe8ad459ab0d02498b44e68e2a9b488e0864bb0f6da6a5ac0302c4e8350c51d"
+    },
+    "android-universal": {
+      "filename": "app-universal-release.apk",
+      "downloadUrl": "https://github.com/rafliadipratama/sorafy/releases/download/v2.1.2/app-universal-release.apk",
+      "sizeBytes": 4743641,
+      "size": "4.5 MB",
+      "sha256": "78be4ff27350a436676655c89b908d8439e43da9bca5772a0c274e01abda9760"
+    }
+  },
+  "ios": {
+    "version": "2.0.0",
+    "releaseUrl": "https://github.com/rafliadipratama/sorafy/releases/tag/v2.0.0",
+    "assets": {
+      "ios-ipa": {
+        "filename": "SoraFy-iOS.ipa",
+        "downloadUrl": "https://github.com/rafliadipratama/sorafy/releases/download/v2.0.0/SoraFy-iOS.ipa",
+        "sizeBytes": 209632,
+        "size": "205 KB"
+      }
+    }
+  }
+}
